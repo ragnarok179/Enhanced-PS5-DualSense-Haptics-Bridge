@@ -57,8 +57,8 @@ Designed to be simple and automatic, the mod **does NOT require DSX or DS4Window
 
 1. Download both ZIP files from the [**latest GitHub Release**](https://github.com/ragnarok179/Enhanced-PS5-DualSense-Haptics-Bridge/releases):
 
-   * `Enhanced\_PS5\_DualSense\_Haptics\_Vx.xx.zip`
-   * `Enhanced\_PS5\_DualSense\_Haptics\_Bridge\_Vx.xx.zip`
+   * `Enhanced_PS5_DualSense_Haptics_Vx.xx.zip` (Mod ZIP)
+   * `Enhanced_PS5_DualSense_Haptics_Bridge_Vx.xx.zip` (Bridge ZIP)
    * Do **not** download GitHub's automatically generated **Source code** archives or `BRIDGE\_COMPATIBILITY.json`.
 2. Place the **BeamNG mod ZIP** in your BeamNG mods folder.
 3. Extract the complete **Bridge ZIP** anywhere on Windows.
@@ -66,9 +66,9 @@ Designed to be simple and automatic, the mod **does NOT require DSX or DS4Window
    * Do not move individual files out of the extracted Bridge folder.
 4. Connect your DualSense through **USB or Bluetooth**.
 5. Start BeamNG and **disable BeamNG's native controller vibration** in the game settings.
-6. Run `START\_BRIDGE.exe`.
+6. Run `START_BRIDGE.exe`.
 
-   * Or use `START\_BRIDGE\_AND\_BEAMNG.exe` to automatically start both the Bridge and BeamNG.
+   * Or use `START_BRIDGE_AND_BEAMNG.exe` to automatically start both the Bridge and BeamNG.
    * You can create a shortcut to either launcher on your desktop or taskbar if you wish.
 
 ### Notes
